@@ -1,183 +1,8 @@
 {
-  "generated_at": "2026-12-11T09:47:38.349611+00:00",
-  "count": 57,
+  "generated_at": "2026-12-14T12:58:54.293095+00:00",
+  "count": 60,
   "resolution_m": 250,
   "files": [
-    {
-      "filename": "utci_2026-12-11T12-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-11T12-00-00.000000000.tif",
-      "valid_time": "2026-12-11T12:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-11T12-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-11T15-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-11T15-00-00.000000000.tif",
-      "valid_time": "2026-12-11T15:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-11T15-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-11T18-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-11T18-00-00.000000000.tif",
-      "valid_time": "2026-12-11T18:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-11T18-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-11T21-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-11T21-00-00.000000000.tif",
-      "valid_time": "2026-12-11T21:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-11T21-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T00-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T00-00-00.000000000.tif",
-      "valid_time": "2026-12-12T00:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T00-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T03-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T03-00-00.000000000.tif",
-      "valid_time": "2026-12-12T03:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T03-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T06-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T06-00-00.000000000.tif",
-      "valid_time": "2026-12-12T06:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T06-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T09-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T09-00-00.000000000.tif",
-      "valid_time": "2026-12-12T09:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T09-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T12-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T12-00-00.000000000.tif",
-      "valid_time": "2026-12-12T12:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T12-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T15-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T15-00-00.000000000.tif",
-      "valid_time": "2026-12-12T15:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T15-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T18-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T18-00-00.000000000.tif",
-      "valid_time": "2026-12-12T18:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T18-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-12T21-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-12T21-00-00.000000000.tif",
-      "valid_time": "2026-12-12T21:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-12T21-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T00-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T00-00-00.000000000.tif",
-      "valid_time": "2026-12-13T00:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T00-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T03-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T03-00-00.000000000.tif",
-      "valid_time": "2026-12-13T03:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T03-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T06-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T06-00-00.000000000.tif",
-      "valid_time": "2026-12-13T06:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T06-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T09-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T09-00-00.000000000.tif",
-      "valid_time": "2026-12-13T09:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T09-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T12-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T12-00-00.000000000.tif",
-      "valid_time": "2026-12-13T12:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T12-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T15-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T15-00-00.000000000.tif",
-      "valid_time": "2026-12-13T15:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T15-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T18-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T18-00-00.000000000.tif",
-      "valid_time": "2026-12-13T18:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T18-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-13T21-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-13T21-00-00.000000000.tif",
-      "valid_time": "2026-12-13T21:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-13T21-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-14T00-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-14T00-00-00.000000000.tif",
-      "valid_time": "2026-12-14T00:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-14T00-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-14T03-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-14T03-00-00.000000000.tif",
-      "valid_time": "2026-12-14T03:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-14T03-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-14T06-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-14T06-00-00.000000000.tif",
-      "valid_time": "2026-12-14T06:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-14T06-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-14T09-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-14T09-00-00.000000000.tif",
-      "valid_time": "2026-12-14T09:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-14T09-00-00.000000000.tif"
-    },
-    {
-      "filename": "utci_2026-12-14T12-00-00.000000000.tif",
-      "url": "./data/utci_2026-12-14T12-00-00.000000000.tif",
-      "valid_time": "2026-12-14T12:00:00.000000000Z",
-      "resolution_m": 250,
-      "diag_url": "./data/diag_2026-12-14T12-00-00.000000000.tif"
-    },
     {
       "filename": "utci_2026-12-14T15-00-00.000000000.tif",
       "url": "./data/utci_2026-12-14T15-00-00.000000000.tif",
@@ -291,11 +116,25 @@
       "diag_url": "./data/diag_2026-12-16T12-00-00.000000000.tif"
     },
     {
+      "filename": "utci_2026-12-16T15-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-16T15-00-00.000000000.tif",
+      "valid_time": "2026-12-16T15:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-16T15-00-00.000000000.tif"
+    },
+    {
       "filename": "utci_2026-12-16T18-00-00.000000000.tif",
       "url": "./data/utci_2026-12-16T18-00-00.000000000.tif",
       "valid_time": "2026-12-16T18:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-16T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-16T21-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-16T21-00-00.000000000.tif",
+      "valid_time": "2026-12-16T21:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-16T21-00-00.000000000.tif"
     },
     {
       "filename": "utci_2026-12-17T00-00-00.000000000.tif",
@@ -305,11 +144,25 @@
       "diag_url": "./data/diag_2026-12-17T00-00-00.000000000.tif"
     },
     {
+      "filename": "utci_2026-12-17T03-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-17T03-00-00.000000000.tif",
+      "valid_time": "2026-12-17T03:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-17T03-00-00.000000000.tif"
+    },
+    {
       "filename": "utci_2026-12-17T06-00-00.000000000.tif",
       "url": "./data/utci_2026-12-17T06-00-00.000000000.tif",
       "valid_time": "2026-12-17T06:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-17T06-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-17T09-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-17T09-00-00.000000000.tif",
+      "valid_time": "2026-12-17T09:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-17T09-00-00.000000000.tif"
     },
     {
       "filename": "utci_2026-12-17T12-00-00.000000000.tif",
@@ -319,11 +172,25 @@
       "diag_url": "./data/diag_2026-12-17T12-00-00.000000000.tif"
     },
     {
+      "filename": "utci_2026-12-17T15-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-17T15-00-00.000000000.tif",
+      "valid_time": "2026-12-17T15:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-17T15-00-00.000000000.tif"
+    },
+    {
       "filename": "utci_2026-12-17T18-00-00.000000000.tif",
       "url": "./data/utci_2026-12-17T18-00-00.000000000.tif",
       "valid_time": "2026-12-17T18:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-17T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-17T21-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-17T21-00-00.000000000.tif",
+      "valid_time": "2026-12-17T21:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-17T21-00-00.000000000.tif"
     },
     {
       "filename": "utci_2026-12-18T00-00-00.000000000.tif",
@@ -333,11 +200,25 @@
       "diag_url": "./data/diag_2026-12-18T00-00-00.000000000.tif"
     },
     {
+      "filename": "utci_2026-12-18T03-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-18T03-00-00.000000000.tif",
+      "valid_time": "2026-12-18T03:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-18T03-00-00.000000000.tif"
+    },
+    {
       "filename": "utci_2026-12-18T06-00-00.000000000.tif",
       "url": "./data/utci_2026-12-18T06-00-00.000000000.tif",
       "valid_time": "2026-12-18T06:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-18T06-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-18T09-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-18T09-00-00.000000000.tif",
+      "valid_time": "2026-12-18T09:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-18T09-00-00.000000000.tif"
     },
     {
       "filename": "utci_2026-12-18T12-00-00.000000000.tif",
@@ -347,11 +228,25 @@
       "diag_url": "./data/diag_2026-12-18T12-00-00.000000000.tif"
     },
     {
+      "filename": "utci_2026-12-18T15-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-18T15-00-00.000000000.tif",
+      "valid_time": "2026-12-18T15:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-18T15-00-00.000000000.tif"
+    },
+    {
       "filename": "utci_2026-12-18T18-00-00.000000000.tif",
       "url": "./data/utci_2026-12-18T18-00-00.000000000.tif",
       "valid_time": "2026-12-18T18:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-18T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-18T21-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-18T21-00-00.000000000.tif",
+      "valid_time": "2026-12-18T21:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-18T21-00-00.000000000.tif"
     },
     {
       "filename": "utci_2026-12-19T00-00-00.000000000.tif",
@@ -361,11 +256,25 @@
       "diag_url": "./data/diag_2026-12-19T00-00-00.000000000.tif"
     },
     {
+      "filename": "utci_2026-12-19T03-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-19T03-00-00.000000000.tif",
+      "valid_time": "2026-12-19T03:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-19T03-00-00.000000000.tif"
+    },
+    {
       "filename": "utci_2026-12-19T06-00-00.000000000.tif",
       "url": "./data/utci_2026-12-19T06-00-00.000000000.tif",
       "valid_time": "2026-12-19T06:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-19T06-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-19T09-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-19T09-00-00.000000000.tif",
+      "valid_time": "2026-12-19T09:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-19T09-00-00.000000000.tif"
     },
     {
       "filename": "utci_2026-12-19T12-00-00.000000000.tif",
@@ -375,11 +284,25 @@
       "diag_url": "./data/diag_2026-12-19T12-00-00.000000000.tif"
     },
     {
+      "filename": "utci_2026-12-19T15-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-19T15-00-00.000000000.tif",
+      "valid_time": "2026-12-19T15:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-19T15-00-00.000000000.tif"
+    },
+    {
       "filename": "utci_2026-12-19T18-00-00.000000000.tif",
       "url": "./data/utci_2026-12-19T18-00-00.000000000.tif",
       "valid_time": "2026-12-19T18:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-19T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-19T21-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-19T21-00-00.000000000.tif",
+      "valid_time": "2026-12-19T21:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-19T21-00-00.000000000.tif"
     },
     {
       "filename": "utci_2026-12-20T00-00-00.000000000.tif",
@@ -401,6 +324,104 @@
       "valid_time": "2026-12-20T12:00:00.000000000Z",
       "resolution_m": 250,
       "diag_url": "./data/diag_2026-12-20T12-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-20T18-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-20T18-00-00.000000000.tif",
+      "valid_time": "2026-12-20T18:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-20T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-21T00-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-21T00-00-00.000000000.tif",
+      "valid_time": "2026-12-21T00:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-21T00-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-21T06-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-21T06-00-00.000000000.tif",
+      "valid_time": "2026-12-21T06:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-21T06-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-21T12-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-21T12-00-00.000000000.tif",
+      "valid_time": "2026-12-21T12:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-21T12-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-21T18-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-21T18-00-00.000000000.tif",
+      "valid_time": "2026-12-21T18:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-21T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-22T00-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-22T00-00-00.000000000.tif",
+      "valid_time": "2026-12-22T00:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-22T00-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-22T06-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-22T06-00-00.000000000.tif",
+      "valid_time": "2026-12-22T06:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-22T06-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-22T12-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-22T12-00-00.000000000.tif",
+      "valid_time": "2026-12-22T12:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-22T12-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-22T18-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-22T18-00-00.000000000.tif",
+      "valid_time": "2026-12-22T18:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-22T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-23T00-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-23T00-00-00.000000000.tif",
+      "valid_time": "2026-12-23T00:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-23T00-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-23T06-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-23T06-00-00.000000000.tif",
+      "valid_time": "2026-12-23T06:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-23T06-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-23T12-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-23T12-00-00.000000000.tif",
+      "valid_time": "2026-12-23T12:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-23T12-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-23T18-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-23T18-00-00.000000000.tif",
+      "valid_time": "2026-12-23T18:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-23T18-00-00.000000000.tif"
+    },
+    {
+      "filename": "utci_2026-12-24T00-00-00.000000000.tif",
+      "url": "./data/utci_2026-12-24T00-00-00.000000000.tif",
+      "valid_time": "2026-12-24T00:00:00.000000000Z",
+      "resolution_m": 250,
+      "diag_url": "./data/diag_2026-12-24T00-00-00.000000000.tif"
     }
   ],
   "diag_bands": [
